@@ -1,0 +1,17 @@
+.bisub-vi {
+  display: block;
+  margin-top: 0.15em;
+  line-height: 1.25;
+  white-space: pre-wrap;
+  pointer-events: none;
+}
+
+.bisub-vi.bisub-above {
+  margin-top: 0;
+  margin-bottom: 0.15em;
+}
+
+.bisub-vi.bisub-status {
+  font-style: italic;
+  opacity: 0.85;
+}

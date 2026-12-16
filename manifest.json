@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Bilingual Subs (EN + VI)",
+  "version": "0.1.0",
+  "description": "Shows Vietnamese subtitles alongside the English ones on HBO Max.",
+  "permissions": ["storage"],
+  "action": { "default_popup": "popup.html", "default_title": "Bilingual Subs" },
+  "content_scripts": [
+    {
+      "matches": ["https://*.hbomax.com/*", "https://*.max.com/*"],
+      "js": ["src/hook.js"],
+      "world": "MAIN",
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["https://*.hbomax.com/*", "https://*.max.com/*"],
+      "js": ["src/vtt.js", "src/mpd.js", "src/translator.js", "src/content.js"],
+      "css": ["src/overlay.css"],
+      "run_at": "document_start"
+    }
+  ]
+}
