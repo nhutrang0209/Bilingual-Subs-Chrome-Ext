@@ -23,6 +23,13 @@ After editing the code: press the reload icon on the extension card, then reload
 - **Vietnamese position**: below or above the English line.
 - Font size, colour, on/off.
 
+## Publish to the Chrome Web Store
+- Build: `powershell -ExecutionPolicy Bypass -File tools/build.ps1` → `dist/bilingual-subs-<version>.zip`.
+- Listing text, permission justifications, privacy answers: `docs/store-listing.md`.
+- Privacy policy: `docs/privacy.html`, served by GitHub Pages (`main` / `/docs`).
+- Icons: `tools/make-icons.ps1 -OutDir icons`.
+- Bump `version` in `manifest.json` before every upload.
+
 ## If it breaks
 HBO Max may change its player. The subtitle selector is `SITE.cueSelector` in `src/content.js`.
 Check the Console for `[bisub]` messages.
